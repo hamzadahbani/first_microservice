@@ -25,7 +25,7 @@ public class BankAccountServiceApplication {
 				BankAccount bankAccount = BankAccount.builder().
 						id(UUID.randomUUID().toString()).
 						type(Math.random()>0.5? AccountType.SAVING_ACCOUNT:AccountType.CURRENT_ACCOUNT).
-						balance(10000*Math.random()*99999).
+						balance(10000+Math.random()*99999).
 						createAt(new Date()).
 						currency("MAD")
 						.build();
